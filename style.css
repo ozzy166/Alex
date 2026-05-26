@@ -1,0 +1,94 @@
+span {
+  font-weight: 900;
+  font-size: 20px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: brown;
+}
+.span2 {
+  background-color: blue;
+}
+h1 {
+  background-color: black;
+  color: antiquewhite;
+  width: 60%;
+}
+/* background,color,font */
+/* units:pixel 16px, percentage 100%, rem, em,vw, */
+/* width,padding,margin,height */
+/* rem=16 */
+
+/*width*/
+
+img {
+  width: 40%;
+  height: 200px;
+}
+
+/* padding   nouth(top) east(right) south(down) west(left) */
+/* padding: 20px 10px 5px 30px */
+h1 {
+  padding-top: 5%;
+  padding-left: 35%;
+  padding-bottom: 5%;
+}
+.span2 {
+  padding: 1px 10px 1px 10px;
+}
+
+/* margin */
+h1 {
+  margin: 10%;
+}
+
+li {
+  background-color: blue;
+  margin: 2%;
+  padding: 2%;
+  width: 20%;
+  font-size: 150%;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+/* border */
+h2 {
+  border-width: 2px;
+  border-style: solid;
+  border-color: rgb(11, 11, 222);
+  border-radius: 10px;
+  padding: 4px 3px 7px 4px;
+}
+img {
+  border-radius: 10px;
+  font-size: 150%;
+  width: 50%;
+}
+body {
+  background-color: antiquewhite;
+}
+/* a:link,a:visited, */
+a:link {
+  color: rgb(20, 146, 200);
+}
+a:visited {
+  color: rgb(0, 255, 13);
+}
+
+/* how to style list item  */
+ol {
+  list-style: upper-alpha;
+  display: flex;
+}
+ul {
+  list-style: square;
+  margin: auto;
+}
+.ko {
+  display: flex;
+  flex-wrap: wrap;
+  /* gap: calc(10px); */
+  justify-content: space-between;
+}
+p {
+  background-color: blue;
+  width: 1000px;
+}
